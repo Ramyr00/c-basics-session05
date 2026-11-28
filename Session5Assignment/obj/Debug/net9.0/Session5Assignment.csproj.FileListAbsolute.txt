@@ -1,0 +1,14 @@
+E:\route course\Session5Assignment\Session5Assignment\bin\Debug\net9.0\Session5Assignment.exe
+E:\route course\Session5Assignment\Session5Assignment\bin\Debug\net9.0\Session5Assignment.deps.json
+E:\route course\Session5Assignment\Session5Assignment\bin\Debug\net9.0\Session5Assignment.runtimeconfig.json
+E:\route course\Session5Assignment\Session5Assignment\bin\Debug\net9.0\Session5Assignment.dll
+E:\route course\Session5Assignment\Session5Assignment\bin\Debug\net9.0\Session5Assignment.pdb
+E:\route course\Session5Assignment\Session5Assignment\obj\Debug\net9.0\Session5Assignment.GeneratedMSBuildEditorConfig.editorconfig
+E:\route course\Session5Assignment\Session5Assignment\obj\Debug\net9.0\Session5Assignment.AssemblyInfoInputs.cache
+E:\route course\Session5Assignment\Session5Assignment\obj\Debug\net9.0\Session5Assignment.AssemblyInfo.cs
+E:\route course\Session5Assignment\Session5Assignment\obj\Debug\net9.0\Session5Assignment.csproj.CoreCompileInputs.cache
+E:\route course\Session5Assignment\Session5Assignment\obj\Debug\net9.0\Session5Assignment.dll
+E:\route course\Session5Assignment\Session5Assignment\obj\Debug\net9.0\refint\Session5Assignment.dll
+E:\route course\Session5Assignment\Session5Assignment\obj\Debug\net9.0\Session5Assignment.pdb
+E:\route course\Session5Assignment\Session5Assignment\obj\Debug\net9.0\Session5Assignment.genruntimeconfig.cache
+E:\route course\Session5Assignment\Session5Assignment\obj\Debug\net9.0\ref\Session5Assignment.dll
